@@ -2,3 +2,20 @@
 
 GET {{Model1_HostAddress}}/weatherforecast/
 Accept: application/json
+
+@spotId=0
+GET {{Model1_HostAddress}}/system/api/scenicSpot/{{1}}
+###
+
+GET {{Model1_HostAddress}}/system/api/scenicSpot/{{spotId}}
+
+###
+
+@restaurantId=0
+GET {{Model1_HostAddress}}/system/api/restaurant/{{restaurantId}}
+
+###
+
+GET {{Model1_HostAddress}}/system/api/restaurant/{{restaurantId}}
+
+###
